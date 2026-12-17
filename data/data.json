@@ -96,11 +96,15 @@
       "afternoon": true,
       "operations": [
         {
-          "text": "一般吊運",
+          "text": "吊運大型物件",
           "riskType": "high"
         },
         {
           "text": "熱工序",
+          "riskType": "high"
+        },
+        {
+          "text": "610通插工字椿",
           "riskType": "high"
         }
       ],
@@ -142,5 +146,5 @@
     "updateTime": "2026-08-24T10:02:00+08:00",
     "source": "hko-auto"
   },
-  "lastUpdated": "2026-12-15T05:14:32.785Z"
+  "lastUpdated": "2026-12-17T23:33:28.318Z"
 }
